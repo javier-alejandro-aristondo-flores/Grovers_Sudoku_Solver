@@ -1,5 +1,5 @@
 # Grovers_Sudoku_Solver
-A collection of sudoku solvers, culminating in the use of Grover's Algorithm to solve the board. Inspired by, but not copied from the MS Quantum Katas.
+A collection of sudoku solvers, culminating in the use of Grover's Search Algorithm to solve the board.
 
 Basically, I had the idea to solve the sudoku board with graph coloring after bashing my head with other methods, such as using extended rules, namely Set Equivalence Theory (S.E.T), https://www.sudokuwiki.org/sudoku/Generalizing_Sudoku_Strategies.pdf
 
