@@ -1,0 +1,21 @@
+[workspace]
+name = "grovers-sudoku-solver"
+channels = ["conda-forge"]
+platforms = [{ subdir = "linux-64", cuda = "12" }]
+requires-pixi = ">=0.85"
+
+[dependencies]
+python = "3.14.*"
+qiskit = ">=2.6,<3"
+# CUDA build: the GPU Grover cell uses AerSimulator(device='GPU')
+qiskit-aer = { version = ">=0.18.2,<0.19", build = "cuda*" }
+ipykernel = "*"
+nbclient = "*"
+nbconvert = "*"
+
+[pypi-dependencies]
+# Reads the .sdk puzzle files (Sudoku.decode)
+sudokutools = "*"
+
+[tasks]
+kernel = 'python -m ipykernel install --user --name grovers-sudoku --display-name "Grovers Sudoku Solver (pixi)"'
